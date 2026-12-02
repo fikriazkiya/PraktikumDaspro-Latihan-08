@@ -1,7 +1,7 @@
 import java.util.Scanner;
 
 public class nilaiMahasiswaAbsen08 {
-     // Membaca nilai 0-100, ulangi jika tidak valid
+     // ngebaca nilai 0-100, ulangi jika tidak valid
     public static double inputNilai(Scanner sc, String label) {
         double nilai;
         while (true) {

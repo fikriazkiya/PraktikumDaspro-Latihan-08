@@ -3,13 +3,13 @@ import java.util.Scanner;
 public class PegawaiAbsen08 {
     // buat mengembalikan jam kerja terbanyak dalam sehari untuk satu pegawai
     public static int cariJamTerbanyak(int[] jamKerja) {
-        int max = jamKerja[0];
+        int jamKerjaTerbanyak = jamKerja[0];
         for (int i = 1; i < jamKerja.length; i++) {
-            if (jamKerja[i] > max) {
-                max = jamKerja[i];
+            if (jamKerja[i] > jamKerjaTerbanyak) {
+                jamKerjaTerbanyak = jamKerja[i];
             }
         }
-        return max;
+        return jamKerjaTerbanyak;
     }
 
     // pegawai lembur jika total jam kerja > 40
